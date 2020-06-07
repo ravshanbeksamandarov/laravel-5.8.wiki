@@ -13,7 +13,9 @@ Tizimning asosiy maqsadi:
 Loyixaning asosiy foydalanuvchilar 
 
 •	Dastur administratorlari
+
 •	Xodimlar
+
 •	Oddiy foydalanuvchilari
 
 Loyixaga qo'yiladigan talablar
@@ -21,21 +23,36 @@ Loyixaga qo'yiladigan talablar
 Administrator.
 
 Talab 1. Administrator sifatida, do’kon haqidagi malumotlarni qo’shishni qila olishi kerak.
+
 Talab 2. Administrator sifatida, kiyim-kechaklar  haqidagi malumotlarni o’zgartirishni qila olishi kerak.
+
 Talab 3. Administrator sifatida, kiyim-kechaklar  haqidagi malumotlar ro’yhatini ko’ra olishi kerak.
+
 Talab 4. Administrator sifatida, kiyim-kechaklar  haqidagi malumotlarni tizimdan o’chira olishi kerak.
+
 Talab 5. Administrator sifatida, kiyim-kechaklar tizimda registratsiya qila olishi kerak
-Talab 5. Administrator sifatida, xabarlarni ro’yhatini tizimda ko’ra olishi kerak.
-Talab 6. Administrator sifatida, kiyim-kechaklar haqidagi malumotlarni o’zgartira olishi kerak.
-Talab 7. Administrator sifatida, xabarlarni haqidagi malumotlarni tizimdan o’chira olishi kerak.
+
+Talab 6. Administrator sifatida, xabarlarni ro’yhatini tizimda ko’ra olishi kerak.
+
+Talab 7. Administrator sifatida, kiyim-kechaklar haqidagi malumotlarni o’zgartira olishi kerak.
+
+Talab 8. Administrator sifatida, xabarlarni haqidagi malumotlarni tizimdan o’chira olishi kerak.
+
 Xodimlar
-Talab 8. Xodim sifatida, , kiyim-kechaklar haqidagi malumotlarni qo’shishni qila olishi kerak.
-Talab 9. Xodim sifatida, , kiyim-kechaklar haqidagi malumotlarni o’zgartirishni qila olishi kerak.
-Talab 10. Xodim sifatida, , kiyim-kechaklar haqidagi malumotlar ro’yhatini ko’ra olishi kerak.
-Talab 11. Xodim sifatida, , kiyim-kechaklar haqidagi malumotlarni tizimdan o’chira olishi kerak.
+
+Talab 9. Xodim sifatida, , kiyim-kechaklar haqidagi malumotlarni qo’shishni qila olishi kerak.
+
+Talab 10. Xodim sifatida, , kiyim-kechaklar haqidagi malumotlarni o’zgartirishni qila olishi kerak.
+
+Talab 11. Xodim sifatida, , kiyim-kechaklar haqidagi malumotlar ro’yhatini ko’ra olishi kerak.
+
+Talab 12. Xodim sifatida, , kiyim-kechaklar haqidagi malumotlarni tizimdan o’chira olishi kerak.
 
 
 Hisobotlar.
-Talab 12. Tizim eng keng hisobot bera olishi kerak.
-Talab 13. Tizim eng ko'p kasallik tarqalgan hududlar haqida hisobot bera olishi kerak.
-Talab 14. Tizim qaysi dori vositasiga talab eng ko'pligi haqida ma'lumot bera olishi kerak.
+
+Talab 13. Tizim eng keng hisobot bera olishi kerak.
+
+Talab 14. Tizim eng ko'p kasallik tarqalgan hududlar haqida hisobot bera olishi kerak.
+
+Talab 15. Tizim qaysi dori vositasiga talab eng ko'pligi haqida ma'lumot bera olishi kerak.
